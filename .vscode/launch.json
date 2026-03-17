@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/elisaoci/Desktop/pupupu/C5_s21_decimal-1/src",
+      "program": "/Users/elisaoci/Desktop/pupupu/C5_s21_decimal-1/src/build/Debug/outDebug"
+    }
+  ]
+}
